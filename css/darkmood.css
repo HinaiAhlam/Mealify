@@ -1,0 +1,28 @@
+:root {
+    --nav-bg: #ffffff;
+    --main-light-bg: #eee;
+    --color-primary: #ce1212;
+    --main-font-color: #37373f;
+    --third-font-color: #7f7f90;
+    --white-color: #ffffff;
+}
+
+.moon-icon {
+    display: none;
+}
+.sun-icon {
+    display: inline-block;
+}
+
+body:has(#theme-toggle:checked) .moon-icon {
+    display: inline-block;
+}
+body:has(#theme-toggle:checked) .sun-icon {
+    display: none;
+}
+body:has(#theme-toggle:checked) .member-card,
+body:has(#theme-toggle:checked) .contact-form,
+body:has(#theme-toggle:checked) .gallery-item {
+    background-color: #171717;
+    border-color: #252525;
+}
